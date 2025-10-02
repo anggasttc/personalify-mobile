@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Personalify</string>
+    <string name="personalify_title">Personalify</string>
+    <string name="monthly_recap">Here\'s your monthly recap!</string>
+    <string name="emotion_analyzing">Your music vibe is being analyzed...</string>
+
+    <!-- Time Range Options -->
+    <string name="short_term">Short Term</string>
+    <string name="mid_term">Mid Term</string>
+    <string name="long_term">Long Term</string>
+
+    <!-- Tab Titles -->
+    <string name="tab_artists">Top Artists</string>
+    <string name="tab_tracks">Top Tracks</string>
+    <string name="tab_genres">Top Genres</string>
+</resources>

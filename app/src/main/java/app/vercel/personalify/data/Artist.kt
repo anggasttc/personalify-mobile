@@ -1,0 +1,9 @@
+package app.vercel.personalify.data
+
+data class Artist(
+    val id: String,
+    val name: String,
+    val imageUrl: String,
+    val genres: List<String>,
+    val popularity: Int
+)
